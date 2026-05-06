@@ -1,0 +1,14 @@
+streamlit
+pymupdf
+transformers
+sentence-transformers
+anthropic
+deep-translator
+networkx
+plotly
+wordcloud
+matplotlib
+scikit-learn
+spacy
+python-dotenv
+torch
